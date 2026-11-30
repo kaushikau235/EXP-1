@@ -76,9 +76,9 @@ b. To verify Kirchhoff's Current Law (KCL) for the given circuit.
 ### B. KCL – Current measurements
 
 | S. No.| Branch current I1 (A) | Branch current I2 (A) | Branch current I3 (A) | I1 + I2 + I3 (A) |
-|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| Theoritical |-0.136A|0.08A|0.05A|3.27v| | |
-| Practical |-0.14A|0.08A|0.05A|3.2v| | |
+|:---:|:---:|:---:|:---:|:---:|
+| Theoritical |-0.136A|0.08A|0.05A|3.27v|
+| Practical |-0.14A|0.08A|0.05A|3.2v|
 
 ## CALCULATIONS
 
