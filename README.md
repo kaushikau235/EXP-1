@@ -1,6 +1,6 @@
 ## EXPERIMENT NO. 1 – VERIFICATION OF KIRCHHOFF'S LAWS
 
-| **Name:** |  | **Reg. No.:** |  |
+| **Name:** | A.U.KAUSHIK  | **Reg. No.:** |  |
 |---|---|---|---|
 | **Date:** | | **Batch / Section:** | |
 
