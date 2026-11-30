@@ -75,10 +75,10 @@ b. To verify Kirchhoff's Current Law (KCL) for the given circuit.
 
 ### B. KCL – Current measurements
 
-| S. No. | Supply voltage Vs (V) | Total current It (A) | Branch current I1 (A) | Branch current I2 (A) | Branch current I3 (A) | I1 + I2 + I3 (A) |
+| S. No.| Branch current I1 (A) | Branch current I2 (A) | Branch current I3 (A) | I1 + I2 + I3 (A) |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| Theoritical | | | | | | |
-| Practical | | | | | | |
+| Theoritical |-0.136A|0.08A|0.05A|3.27v| | |
+| Practical |-0.14A|0.08A|0.05A|3.2v| | |
 
 ## CALCULATIONS
 
@@ -86,11 +86,7 @@ b. To verify Kirchhoff's Current Law (KCL) for the given circuit.
 
 According to KVL, **Vs = VR1 + VR2 + VR3**.
 
-Substitute the observed values and verify that the algebraic sum of the voltage drops is approximately equal to the supply voltage.
 
-*[ Paste the KVL calculation screenshot here ]*
-
-**Figure 5:** KVL calculation
 
 ### B. KCL
 
@@ -104,4 +100,4 @@ Substitute the observed values and verify that the total current entering the no
 
 ## RESULT
 
-Thus, Kirchhoff's Voltage Law (KVL) and Kirchhoff's Current Law (KCL) were verified experimentally and through Proteus simulation for the given circuits.
+Thus, for the given circuit, Kirchhoff’s Laws, (a) KVL and (b) KCL are proved.
