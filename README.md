@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 1 – VERIFICATION OF KIRCHHOFF'S LAWS
 
-| **Name:** | A.U.KAUSHIK  | **Reg. No.:** |  |
+| **Name:** | A.U.KAUSHIK  | **Reg. No.:** | 26001342  |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** |30-11-2026 | **Batch / Section:** |2026 /B.E.CSE |
 
 ---
 
@@ -34,51 +34,35 @@ b. To verify Kirchhoff's Current Law (KCL) for the given circuit.
 
 ### A. Verification of KVL
 
-1. Connect the circuit as shown in the KVL circuit diagram.
-2. Ensure that the RPS output is set to zero volts before switching it on.
-3. Check that all meters are correctly connected and set to their zero positions.
-4. Switch on the RPS and gradually set the required input voltage within the specified range.
-5. Measure and record the voltage across each resistor using the voltmeters.
-6. Repeat the measurements for different input-voltage values and tabulate the readings.
+1. Connect as per the circuit diagram.
+2. Check if the RPS voltage is set to zero voltage.
+3. Check all the meters for null position.
+4. Switch on the RPS.
+5. Set the input voltage to a value between 0V to 30V.
+6. Record the voltage values shown in the voltmeter connected across each resistor.
+7. Take readings for different values of input voltage and tabulate them.
 
 ### B. Verification of KCL
 
-7. Connect the circuit as shown in the KCL circuit diagram.
-8. Ensure that the RPS output is set to zero volts before switching it on.
-9. Check that all meters are correctly connected and set to their zero positions.
-10. Switch on the RPS and gradually set the required input voltage within the specified range.
-11. Measure and record the current in each branch using the ammeters.
-12. Repeat the measurements for different input-voltage values and tabulate the readings.
+1. Connect as per the circuit diagram.
+2. Check if the RPS voltage is set to zero voltage.
+3. Check all the meters for null position.
+4. Switch on the RPS.
+5. Set the input voltage to a value between 0V to 30V.
+6. Record the voltage values shown in the ammeter connected to each resistor.
+7. Take readings for different values of input voltage and tabulate them
 
 ## CIRCUIT DIAGRAMS
 
 ### A. KVL circuit diagram
 
-*[ Insert the KVL circuit diagram here ]*
+<img width="833" height="521" alt="image" src="https://github.com/user-attachments/assets/79cff7cb-14fb-4a54-8a88-164d88580246" />
 
-**Figure 1:** KVL verification circuit
 
 ### B. KCL circuit diagram
 
-*[ Insert the KCL circuit diagram here ]*
+<img width="957" height="465" alt="image" src="https://github.com/user-attachments/assets/67e64ad2-6aeb-4451-be9d-9724abadf664" />
 
-**Figure 2:** KCL verification circuit
-
-## SIMULATION USING PROTEUS
-
-Build the KVL and KCL circuits in Proteus using the same resistor values and supply voltage as the hardware circuit. Place DC voltmeters and DC ammeters from the Virtual Instruments mode, run the simulation, and paste a screenshot showing the meter readings for each circuit.
-
-### A. KVL simulation
-
-*[ Paste the Proteus KVL simulation screenshot here ]*
-
-**Figure 3:** Proteus simulation of KVL circuit
-
-### B. KCL simulation
-
-*[ Paste the Proteus KCL simulation screenshot here ]*
-
-**Figure 4:** Proteus simulation of KCL circuit
 
 ## OBSERVATION AND TABULATION
 
@@ -86,8 +70,8 @@ Build the KVL and KCL circuits in Proteus using the same resistor values and sup
 
 | S. No. | Supply voltage Vs (V) | VR1 (V) | VR2 (V) | VR3 (V) | VR1 + VR2 + VR3 (V) |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| Theoritical |  |  |  | | |
-| Practical | | | | | |
+| Theoritical |6v|1v|2v|3v|6v|
+| Practical |6v|1v|2v|3v|6v|
 
 ### B. KCL – Current measurements
 
