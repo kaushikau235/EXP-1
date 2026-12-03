@@ -83,20 +83,14 @@ b. To verify Kirchhoff's Current Law (KCL) for the given circuit.
 ## CALCULATIONS
 
 ### A. KVL
-
-According to KVL, **Vs = VR1 + VR2 + VR3**.
-
+<img width="1600" height="1486" alt="WhatsApp Image 2026-12-01 at 11 51 54" src="https://github.com/user-attachments/assets/f69d4d66-fcbb-4823-b337-1e8fcd93df2d" />
 
 
 ### B. KCL
 
-According to KCL, **It = I1 + I2 + I3**.
+<img width="1285" height="1436" alt="WhatsApp Image 2026-12-01 at 11 51 53" src="https://github.com/user-attachments/assets/552a88ed-7a2b-4fee-89e9-d54aebd82f20" />
+<img width="1356" height="840" alt="WhatsApp Image 2026-12-01 at 11 51 04" src="https://github.com/user-attachments/assets/58627bb5-e33b-4681-90ad-e5d450ce4d14" />
 
-Substitute the observed values and verify that the total current entering the node is approximately equal to the sum of the branch currents.
-
-*[ Paste the KCL calculation screenshot here ]*
-
-**Figure 6:** KCL calculation
 
 ## RESULT
 
