@@ -2,7 +2,7 @@
 
 | **Name:** | A.U.KAUSHIK  | **Reg. No.:** | 26001342  |
 |---|---|---|---|
-| **Date:** |30-11-2026 | **Batch / Section:** |2026 /B.E.CSE |
+| **Date:** |30-11-2026 | **Batch / Section:** |26ODJ102|
 
 ---
 
